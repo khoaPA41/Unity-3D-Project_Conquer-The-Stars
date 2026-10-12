@@ -34,6 +34,8 @@ Lead a team through turn-based encounters, choose skills and targets, and react 
 - **Reusable Systems** — Factory-based item effects and enum-keyed pooling for actors, VFX, and UI, with return-to-pool parenting and lifecycle cleanup.
 - **Scene Flow** — A dedicated loading scene routes transitions through asynchronous scene loading.
 
+Read the [Technical Overview](TECHNICAL.md) for architecture, implementation decisions, selected challenges, and a code reading guide.
+
 **Built with:** Unity **6000.3.8f1** · C# · URP · Input System · Cinemachine · Unity UI
 
 **Validation:** Targets 30 FPS on Android. Earlier builds have been tested on a physical device; performance measurements and regression validation for the latest changes are pending. The repository includes EditMode tests for character stats, enemy target evaluation, turn order, and save/load.
