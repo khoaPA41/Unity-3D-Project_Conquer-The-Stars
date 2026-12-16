@@ -6,7 +6,6 @@ using ConquerTheStars.Stats;
 using ConquerTheStars.UI.Enemy;
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 namespace ConquerTheStars.UI.Player
 {
